@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+* {
+  color: #fff;
+}
+
+body {
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+}
+
+#tasklist::-webkit-scrollbar {
+  background-color: transparent;
+  height: 5px;
+}
+
+#tasklist::-webkit-scrollbar-thumb {
+  background-color: rgb(143, 143, 143);
+  border-radius: 50px;
+}
+
+/* *********** */
+.card-section {
+  background-color: #1f1f1f;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.glow-btn {
+  transition: all 0.3s ease;
+}
+.glow-btn:hover {
+  box-shadow: 0 0 15px #10b981; /* emerald glow */
+}
+
+#tasklist {
+  scroll-behavior: smooth;
+}
+
+/*  */
+/* Dashboard background gradient */
+body {
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: #fff;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Card hover shadow */
+.rounded-2xl {
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.rounded-2xl:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+}
+
+/* Buttons hover glow */
+button {
+  transition: all 0.2s ease-in-out;
+}
+button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 15px rgba(255, 255, 255, 0.2);
+}
+
+/* Scrollbar styling for task list */
+#tasklist::-webkit-scrollbar {
+  height: 6px;
+  background-color: transparent;
+}
+#tasklist::-webkit-scrollbar-thumb {
+  background-color: rgba(143, 143, 143, 0.6);
+  border-radius: 50px;
+}
+
+/* milestone */
